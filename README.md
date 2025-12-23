@@ -39,7 +39,7 @@ The project follows a classic 3-layer architecture:
 1.  **Clone the repository:**
 
     ```bash
-    git clone [<your-repo-url>](https://github.com/nijat-akhundzada/coffee-mesh-orders-service.git)
+    git clone https://github.com/nijat-akhundzada/coffee-mesh-orders-service.git
     cd orders
     ```
 
